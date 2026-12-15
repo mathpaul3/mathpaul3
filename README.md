@@ -68,17 +68,17 @@
 ## Programming stats 
 
  <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-312%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-373%20hrs%2047%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-135.55%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-249.17%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                6621 commits        ███████░░░░░░░░░░░░░░░░░░   28.22 % 
-🌆 Daytime                8226 commits        █████████░░░░░░░░░░░░░░░░   35.06 % 
-🌃 Evening                3193 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-🌙 Night                  5422 commits        ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
+🌞 Morning                12382 commits       ███████░░░░░░░░░░░░░░░░░░   29.13 % 
+🌆 Daytime                14695 commits       █████████░░░░░░░░░░░░░░░░   34.58 % 
+🌃 Evening                5243 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+🌙 Night                  10181 commits       ██████░░░░░░░░░░░░░░░░░░░   23.95 % 
 ```
 
 
@@ -88,46 +88,45 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-YAML                     6 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   29.66 % 
-Markdown                 5 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   24.84 % 
-Other                    4 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
-TypeScript               3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-JavaScript               1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
+Markdown                 6 hrs 40 mins       ███████████░░░░░░░░░░░░░░   45.42 % 
+TypeScript               3 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
+YAML                     2 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
+JSON                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+Other                    36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 30 mins      █████████████████████░░░░   83.93 % 
-VS Code                  3 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
+Claude Code              9 hrs 38 mins       ████████████████░░░░░░░░░   65.56 % 
+VS Code                  5 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   34.44 % 
 
 💻 Operating System: 
-Mac                      10 hrs 54 mins      █████████████░░░░░░░░░░░░   52.32 % 
-Windows                  9 hrs 56 mins       ████████████░░░░░░░░░░░░░   47.68 % 
+Windows                  12 hrs 35 mins      █████████████████████░░░░   85.62 % 
+Mac                      2 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 57 mins (86.13%)
+⏱ AI Coding Time: 10 hrs 46 mins (73.29%)
 
-✍️ 14,847 lines written by AI, 195 lines written by hand (98.7% AI-written)
+✍️ 10,456 lines written by AI, 103 lines written by hand (99.02% AI-written)
 
-🔤 11,661,063 Input Tokens, 2,786,602 Output Tokens
+🔤 5,635,821 Input Tokens, 1,938,520 Output Tokens
 
-💵 $212.89 Estimated AI Cost This Week
+💵 $108.00 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 157 AI Prompts
+🧠 6 AI Sessions, 92 AI Prompts
 
-Opus                     15,272 lines        █████████████████████████   100.00 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     10,481 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.7% of written lines came from AI
-📚 Verbose Prompter — average 8,667 characters per prompt
-🔁 Iterative Prompter — average 31 prompts per session
-🚀 High AI Trust — 2.87% of changed lines were hand-edited
+🤖 AI-Driven — 99.02% of written lines came from AI
+📚 Verbose Prompter — average 6,436 characters per prompt
+🔁 Iterative Prompter — average 15 prompts per session
+🚀 High AI Trust — 1.73% of changed lines were hand-edited
 ```
 
 
- Last Updated on 2026/10/31/ 22:00:08 UTC
+ Last Updated on 2026/12/15/ 09:53:41 UTC
 <!--END_SECTION:waka-->
 
 </div>
