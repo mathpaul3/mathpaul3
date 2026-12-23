@@ -67,17 +67,17 @@
 ## Programming stats 
 
  <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-401%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-405%20hrs%2017%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-249.32%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                12452 commits       ███████░░░░░░░░░░░░░░░░░░   29.00 % 
-🌆 Daytime                14733 commits       █████████░░░░░░░░░░░░░░░░   34.32 % 
-🌃 Evening                5395 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
-🌙 Night                  10353 commits       ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
+🌞 Morning                12455 commits       ███████░░░░░░░░░░░░░░░░░░   29.00 % 
+🌆 Daytime                14736 commits       █████████░░░░░░░░░░░░░░░░   34.31 % 
+🌃 Evening                5395 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
+🌙 Night                  10362 commits       ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
 ```
 
 
@@ -87,46 +87,45 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 12 hrs              ████████████░░░░░░░░░░░░░   47.77 % 
-TypeScript               6 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   24.82 % 
-Other                    4 hrs 40 mins       █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
-YAML                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
-JavaScript               28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+Markdown                 12 hrs 53 mins      ██████████████░░░░░░░░░░░   55.91 % 
+Other                    4 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
+TypeScript               3 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
+YAML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Text                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
 
 🔥 Editors: 
-Claude Code              21 hrs 21 mins      █████████████████████░░░░   85.02 % 
-VS Code                  3 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
+Claude Code              19 hrs 56 mins      ██████████████████████░░░   86.49 % 
+VS Code                  3 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
 
 💻 Operating System: 
-Windows                  25 hrs 7 mins       █████████████████████████   100.00 % 
+Windows                  23 hrs 3 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 21 hrs 37 mins (86.06%)
+⏱ AI Coding Time: 20 hrs 7 mins (87.31%)
 
-✍️ 11,095 lines written by AI, 22 lines written by hand (99.8% AI-written)
+✍️ 7,986 lines written by AI, 21 lines written by hand (99.74% AI-written)
 
-🔤 11,052,846 Input Tokens, 3,625,627 Output Tokens
+🔤 9,974,766 Input Tokens, 3,020,180 Output Tokens
 
-💵 $241.93 Estimated AI Cost This Week
+💵 $205.02 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 223 AI Prompts
+🧠 5 AI Sessions, 239 AI Prompts
 
-Opus                     11,103 lines        █████████████████████████   100.00 % 
-Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     7,992 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.8% of written lines came from AI
-📚 Verbose Prompter — average 5,883 characters per prompt
-🔁 Iterative Prompter — average 45 prompts per session
-🚀 High AI Trust — 0.39% of changed lines were hand-edited
+🤖 AI-Driven — 99.74% of written lines came from AI
+📚 Verbose Prompter — average 5,517 characters per prompt
+🔁 Iterative Prompter — average 48 prompts per session
+🚀 High AI Trust — 0.52% of changed lines were hand-edited
 ```
 
 
- Last Updated on 2026/12/22/ 23:50:57 UTC
+ Last Updated on 2026/12/23/ 23:46:35 UTC
 <!--END_SECTION:waka-->
 
 </div>
