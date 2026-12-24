@@ -67,17 +67,17 @@
 ## Programming stats 
 
  <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-405%20hrs%2017%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-413%20hrs%208%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-249.32%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-249.34%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                12455 commits       ███████░░░░░░░░░░░░░░░░░░   29.00 % 
-🌆 Daytime                14736 commits       █████████░░░░░░░░░░░░░░░░   34.31 % 
-🌃 Evening                5395 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
-🌙 Night                  10362 commits       ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
+🌞 Morning                12470 commits       ███████░░░░░░░░░░░░░░░░░░   28.99 % 
+🌆 Daytime                14747 commits       █████████░░░░░░░░░░░░░░░░   34.28 % 
+🌃 Evening                5416 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
+🌙 Night                  10383 commits       ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
 ```
 
 
@@ -87,45 +87,45 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 12 hrs 53 mins      ██████████████░░░░░░░░░░░   55.91 % 
-Other                    4 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
-TypeScript               3 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
-YAML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
-Text                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+Markdown                 18 hrs 53 mins      ████████████████░░░░░░░░░   62.64 % 
+Other                    5 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+TypeScript               3 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
+HTML                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+YAML                     34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
 
 🔥 Editors: 
-Claude Code              19 hrs 56 mins      ██████████████████████░░░   86.49 % 
-VS Code                  3 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Claude Code              27 hrs 39 mins      ███████████████████████░░   91.69 % 
+VS Code                  2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
 
 💻 Operating System: 
-Windows                  23 hrs 3 mins       █████████████████████████   100.00 % 
+Windows                  30 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 7 mins (87.31%)
+⏱ AI Coding Time: 27 hrs 58 mins (92.76%)
 
-✍️ 7,986 lines written by AI, 21 lines written by hand (99.74% AI-written)
+✍️ 11,634 lines written by AI, 16 lines written by hand (99.86% AI-written)
 
-🔤 9,974,766 Input Tokens, 3,020,180 Output Tokens
+🔤 12,743,539 Input Tokens, 4,033,373 Output Tokens
 
-💵 $205.02 Estimated AI Cost This Week
+💵 $267.07 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 239 AI Prompts
+🧠 6 AI Sessions, 362 AI Prompts
 
-Opus                     7,992 lines         █████████████████████████   100.00 % 
+Opus                     11,645 lines        █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.74% of written lines came from AI
-📚 Verbose Prompter — average 5,517 characters per prompt
-🔁 Iterative Prompter — average 48 prompts per session
-🚀 High AI Trust — 0.52% of changed lines were hand-edited
+🤖 AI-Driven — 99.86% of written lines came from AI
+📚 Verbose Prompter — average 5,227 characters per prompt
+🔁 Iterative Prompter — average 60 prompts per session
+🚀 High AI Trust — 0.27% of changed lines were hand-edited
 ```
 
 
- Last Updated on 2026/12/23/ 23:46:35 UTC
+ Last Updated on 2026/12/24/ 23:32:28 UTC
 <!--END_SECTION:waka-->
 
 </div>
